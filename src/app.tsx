@@ -11,7 +11,7 @@ import BoardingPass from "./pages/ticketsmenu";
 import OauthRedirect from "./pages/oauthredirect";
 
 // Feature Pages
-import CarbonTracker from "./pages/carbontracker";
+
 import TravelOptimizer from "./pages/TravelOptimizer";
 import ExplorePage from "./pages/explorepage"; 
 
@@ -65,8 +65,7 @@ export default function App() {
         {/* ============================================
             FEATURE PAGES - Funcionalidades especiales
         ============================================ */}
-        <Route path="/explore" element={<ExplorePage />} /> {/* 🆕 NUEVA */}
-        <Route path="/carbon-tracker" element={<CarbonTracker />} />
+        <Route path="/explore" element={<ExplorePage />} /> 
         <Route path="/travel-optimizer" element={<TravelOptimizer />} />
 
         {/* ============================================
